@@ -1,0 +1,18 @@
+@import "../src/ui/tokens/tokens.css";
+@font-face{font-family:"Inter";src:url("/assets/img/197dd743787c17b1.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;}
+@font-face{font-family:"Inter";src:url("/assets/img/47c7baa3f7616162.woff2") format("woff2");font-weight:300;font-style:normal;font-display:swap;}
+@font-face{font-family:"Inter";src:url("/assets/img/3be39f5de46f428c.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;}
+@font-face{font-family:"Fragment Mono";src:url("/assets/img/321275ae590aa42a.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;}
+
+
+* { box-sizing: border-box; }
+html { background: var(--color-background); scroll-behavior: smooth; }
+body { margin: 0; background: var(--color-background); color: var(--color-text); font-family: var(--font-sans); }
+a { color: inherit; text-decoration: none; }
+button, a { -webkit-tap-highlight-color: transparent; }
+::selection { background: var(--color-brand); color: #000; }
+.container { width: min(calc(100% - 48px), var(--container)); margin: 0 auto; }
+.section { position: relative; padding: clamp(80px, 10vw, 160px) 0; overflow: clip; }
+.eyebrow { font-family: var(--font-mono); font-size: 12px; line-height: 1.2; letter-spacing: .08em; text-transform: uppercase; color: var(--color-brand); }
+.muted { color: var(--color-text-secondary); }
+@media (max-width: 809px) { .container { width: min(calc(100% - 32px), var(--container)); } }

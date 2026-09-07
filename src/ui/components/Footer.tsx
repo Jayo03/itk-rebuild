@@ -1,0 +1,2 @@
+import styles from "./Footer.module.css";
+export function Footer(){return <footer className={styles.footer}><div className={styles.top}><a href="/" className={styles.logo}>itk<span>.</span>digital</a><div className={styles.links}><a href="/#work">Work</a><a href="/services">Services</a><a href="/#contact">Contact</a></div></div><div className={styles.bottom}><span>© {new Date().getFullYear()} ITK Digital</span><span>Built for the future.</span></div></footer>}

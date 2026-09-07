@@ -1,0 +1,3 @@
+import { Nav, Footer, CaseStudyCard, SectionHeading, Reveal } from "@/src/ui";
+import { caseStudies } from "@/src/data/case-studies";
+export default function Page(){return <><Nav/><main className="section" style={{paddingTop:170}}><div className="container"><Reveal><SectionHeading eyebrow="Selected work" title="Our case studies" description="Eight services, one embedded team — and a growing body of work across Web3."/></Reveal><div style={{display:'grid',gridTemplateColumns:'repeat(2,minmax(0,1fr))',gap:'70px 24px',marginTop:70}}>{caseStudies.map((s,i)=><Reveal key={s.slug} delay={(i%2)*.08}><CaseStudyCard study={s}/></Reveal>)}</div></div></main><Footer/></>}

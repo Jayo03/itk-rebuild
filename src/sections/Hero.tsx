@@ -1,0 +1,3 @@
+import { BlurInText, Button, Reveal } from "@/src/ui";
+import styles from "./Hero.module.css";
+export function Hero(){return <section className={styles.hero}><div className={styles.glow}/><div className="container"><div className={styles.content}><div className="eyebrow">Web3 marketing & growth</div><h1><BlurInText>Leading Crypto Marketing & Growth Agency</BlurInText></h1><Reveal delay={.25}><p>We help crypto companies get the attention they deserve.</p><div className={styles.actions}><Button href="#contact">Let&apos;s build together</Button><Button href="#work" secondary>View our work</Button></div></Reveal></div><div className={styles.scroll}>SCROLL TO EXPLORE <span>↓</span></div></div></section>}
